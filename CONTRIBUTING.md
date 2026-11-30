@@ -74,5 +74,6 @@ sentences. It'll land in a major version.
 
 ## Licensing
 
-Everything here is MIT. By contributing you agree your work is released under
-the same license.
+Each repository states its license in its `LICENSE` file (MIT, BSD-3-Clause or
+AGPL-3.0-only). By contributing you agree your work is released under that
+repository's license.
