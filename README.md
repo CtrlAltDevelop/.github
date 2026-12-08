@@ -1,5 +1,13 @@
 # .github
 
+[![validate](https://github.com/CtrlAltDevelop/.github/actions/workflows/validate.yml/badge.svg)](https://github.com/CtrlAltDevelop/.github/actions/workflows/validate.yml)
+[![License](https://img.shields.io/github/license/CtrlAltDevelop/.github)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/CtrlAltDevelop/.github/develop)](https://github.com/CtrlAltDevelop/.github/commits/develop)
+[![Community health files](https://img.shields.io/badge/community%20health-default%20files-2ea44f?logo=github)](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)
+[![Issue forms](https://img.shields.io/badge/issue%20forms-validated-blue?logo=github)](ISSUE_TEMPLATE)
+[![Code of Conduct](https://img.shields.io/badge/code%20of%20conduct-enforced-5e60ce)](CODE_OF_CONDUCT.md)
+[![Security policy](https://img.shields.io/badge/security-policy-red?logo=github)](SECURITY.md)
+
 Default community health files for every public repository under
 [@CtrlAltDevelop](https://github.com/CtrlAltDevelop).
 

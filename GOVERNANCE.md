@@ -1,6 +1,6 @@
 # Governance
 
-Short version: one maintainer, MIT license, no committee.
+Short version: one maintainer, open licenses, no committee.
 
 This document exists so you can judge the risk of depending on these packages
 without having to guess.
@@ -59,5 +59,6 @@ answer up front:
   and say so in the README, rather than leaving it ambiguous.
 - If someone credible wants to take one over, I'd rather transfer it than let
   it rot. Email **me.CtrlAltDev@proton.me**.
-- Everything is MIT with a public repo. Forking is always available and never
-  requires my permission.
+- Every public repo carries its own open-source license (see its `LICENSE`
+  file). Forking within those terms is always available and never requires my
+  permission.
